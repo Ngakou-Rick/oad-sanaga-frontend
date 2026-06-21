@@ -1,0 +1,342 @@
+{
+  "common": {
+    "tagline": "Coordinated operation of the Sanaga basin reservoirs.",
+    "menu": "Menu",
+    "account": "Account",
+    "loading": "Loading…",
+    "theme": {
+      "toggle": "Toggle theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "search": "Search…",
+    "liveSync": "Live Sync",
+    "notifications": "Notifications",
+    "help": "Help"
+  },
+  "nav": {
+    "supervision": "Supervision",
+    "oracle": "The Oracle",
+    "prescriptions": "Prescriptions",
+    "simulator": "Simulator",
+    "settings": "Settings",
+    "support": "Support",
+    "logout": "Sign out"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you requested does not exist or has been moved.",
+    "cta": "Back to dashboard"
+  },
+  "login": {
+    "badge": "Secure access",
+    "title": "Sign in to the Sanaga DSS",
+    "subtitle": "Reservoir-dam operations platform — Electricity Development Corporation.",
+    "email": "Email address",
+    "password": "Password",
+    "forgot": "Forgot password?",
+    "remember": "Keep me signed in",
+    "submit": "Sign in",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "restricted": "Restricted to authorized EDC operators and engineers.",
+    "eyebrow": "Decision support tool",
+    "foot": "Electricity Development Corporation — Sanaga basin, Cameroon",
+    "validation": {
+      "emailRequired": "Email address is required",
+      "emailInvalid": "Invalid email address",
+      "passwordMin": "Password must be at least 8 characters",
+      "invalidCredentials": "Invalid credentials"
+    },
+    "showcase": {
+      "etiage": {
+        "title": "Low-flow safeguard",
+        "description": "Anticipate low-water periods and guarantee the reserved downstream flow to Edéa, even in the dry season."
+      },
+      "lompangar": {
+        "title": "Lom Pangar optimization",
+        "description": "Operate the reservoir's 6.2 billion m³ to support hydropower generation year-round."
+      },
+      "forecast": {
+        "title": "Inflow forecasting",
+        "description": "Projected inflows (QE) from hybrid models — SARIMA, Prophet, CNN-BiLSTM — with P10–P90 uncertainty bands."
+      },
+      "coordination": {
+        "title": "Reservoir coordination",
+        "description": "Mbakaou, Mapé, Lom Pangar and Bamendjin operated from a single basin-wide view."
+      },
+      "whatif": {
+        "title": "What-If simulator",
+        "description": "Test release scenarios and instantly measure the impact on storage and downstream support."
+      }
+    }
+  },
+  "forgotPassword": {
+    "title": "Reset your password",
+    "description": "Enter your work email address. A reset link will be sent to you.",
+    "email": "Email address",
+    "submit": "Send reset link",
+    "back": "Back to sign in",
+    "note": "If you do not receive anything, contact your EDC system administrator."
+  },
+  "dashboard": {
+    "title": "Basin overview",
+    "subtitle": "Consolidated hydrological status of the four Sanaga reservoir dams.",
+    "totalStorage": "Total storage",
+    "ofCapacity": "of {value}",
+    "fillRate": "Fill rate",
+    "acrossReservoirs": "across {count} reservoirs",
+    "totalInflow": "Inflow",
+    "aggregateQe": "Aggregate QE",
+    "totalRelease": "Total release",
+    "reservoirsTitle": "Reservoirs",
+    "basinMapTitle": "Basin map",
+    "basinMapCaption": "Sanaga watershed and location of the dams.",
+    "etiage": {
+      "normal": {
+        "label": "Low-flow under control",
+        "title": "Downstream support secured",
+        "description": "Stored volumes are sufficient to guarantee the reserved downstream flow to Edéa."
+      },
+      "watch": {
+        "label": "Watch",
+        "title": "Low-flow watch",
+        "description": "One or more reservoirs are approaching the low threshold. Monitor releases and inflows."
+      },
+      "alert": {
+        "label": "Alert",
+        "title": "Low-flow alert",
+        "description": "Critical level reached. Reserved downstream flow support is at risk in the short term."
+      }
+    }
+  },
+  "barrages": {
+    "title": "Reservoir dams",
+    "subtitle": "The four lead structures of the Sanaga basin.",
+    "table": {
+      "name": "Structure",
+      "river": "River",
+      "capacity": "Capacity",
+      "watershed": "Watershed",
+      "fill": "Fill",
+      "status": "Status",
+      "action": "Action",
+      "view": "Details"
+    },
+    "status": {
+      "normal": "Normal",
+      "watch": "Watch",
+      "alert": "Alert"
+    },
+    "detail": {
+      "river": "River",
+      "capacity": "Usable capacity",
+      "watershed": "Watershed",
+      "commissioned": "Commissioned",
+      "back": "All reservoirs",
+      "tabs": {
+        "overview": "Levels",
+        "forecast": "Forecast",
+        "history": "History"
+      }
+    },
+    "kpi": {
+      "currentVolume": "Current volume",
+      "capacityShort": "of capacity",
+      "fillRate": "Fill rate",
+      "inflow": "Inflow (QE)",
+      "avg12m": "12-mo avg:",
+      "release": "Release (QL)",
+      "downstream": "Downstream"
+    },
+    "charts": {
+      "levelTitle": "Volume trend",
+      "levelSubtitle": "Monthly stored volume (hm³) and usable capacity.",
+      "volume": "Volume",
+      "capacity": "Capacity",
+      "flowTitle": "Inflow / release",
+      "flowSubtitle": "Monthly QE and QL (m³/s).",
+      "inflow": "Inflow (QE)",
+      "release": "Release (QL)"
+    }
+  },
+  "forecast": {
+    "title": "Inflow forecast",
+    "subtitle": "12-month QE projection with a P10–P90 uncertainty band.",
+    "model": "Forecast model",
+    "models": {
+      "sarimax": "SARIMAX (seasonal)",
+      "prophet": "Prophet",
+      "cnnbilstm": "CNN-BiLSTM + attention"
+    },
+    "chartTitle": "Observed and forecast QE",
+    "chartSubtitle": "Observed segment then monthly projection with a P10–P90 band.",
+    "observed": "Observed",
+    "median": "Median (P50)",
+    "band": "P10–P90 band",
+    "boundary": "Forecast"
+  },
+  "whatif": {
+    "title": "What-If simulator",
+    "subtitle": "Assess the impact of a release strategy on storage and low-flow support.",
+    "paramsTitle": "Scenario parameters",
+    "paramsSubtitle": "Adjust the management levers, then run the simulation.",
+    "reservoir": "Reservoir",
+    "targetRelease": "Target release",
+    "horizon": "Horizon",
+    "months": "months",
+    "inflowReduction": "Inflow reduction",
+    "run": "Run simulation",
+    "running": "Running simulation…",
+    "resultTitle": "Result",
+    "resultSubtitle": "Volume projection and risk indicators.",
+    "empty": "Run a simulation to display the results.",
+    "projectedVolume": "Projected volume",
+    "ofCapacity": "of capacity",
+    "etiageSupport": "Low-flow support",
+    "days": "days",
+    "atTargetRelease": "at target release",
+    "risk": "Risk level",
+    "risks": {
+      "low": "Low",
+      "medium": "Moderate",
+      "high": "High"
+    }
+  },
+  "parametres": {
+    "title": "Settings",
+    "subtitle": "Display preferences and application information.",
+    "appearance": "Appearance",
+    "appearanceDesc": "Light, dark, or synced with your system.",
+    "theme": "Theme",
+    "language": "Language",
+    "languageDesc": "Interface language.",
+    "about": "About",
+    "aboutDesc": "Prescription layer of the DSS for operating the Sanaga reservoir dams.",
+    "version": "Version"
+  },
+  "emergency": {
+    "button": "Emergency Shutdown",
+    "title": "Confirm emergency shutdown",
+    "description": "All releases will be reduced to the minimum ecological flow (40 m³/s), an alert will be broadcast and the action logged. Confirm?",
+    "confirm": "Arm shutdown",
+    "cancel": "Cancel",
+    "armedTitle": "Emergency shutdown armed",
+    "armedDescription": "Releases reduced to ecological flow. Optimization suspended.",
+    "lift": "Lift"
+  },
+  "supervision": {
+    "title": "Supervision",
+    "subtitle": "Real-time basin topology and reservoir status.",
+    "topologyTitle": "Basin Topology",
+    "topologySubtitle": "Real-time flow vector visualization.",
+    "reservoirStatus": "Reservoir Status",
+    "kpiFlow": "Real-time flow (Édéa)",
+    "kpiGeneration": "Est. generation",
+    "kpiSaturation": "Basin saturation",
+    "kpiHealth": "System health"
+  },
+  "oracle": {
+    "title": "The Oracle",
+    "subtitle": "SARIMAX hydrological forecast — 6-month volumetric look-ahead.",
+    "projectionTitle": "Flow projection (m³/s)",
+    "regimeAverage": "Average",
+    "regimeDry": "Dry",
+    "regimeWet": "Wet",
+    "reservoir": "Reservoir",
+    "regime": "Regime",
+    "historicalOverlay": "Historical overlay",
+    "export": "Export report",
+    "expectedPeak": "Expected peak",
+    "vsHistoric": "vs historic average",
+    "cumulativeVolume": "Cumulative volume",
+    "ofCapacityProjected": "of capacity (projected)",
+    "confidence": "Model confidence",
+    "reliability": "reliability",
+    "deltaShift": "30-day delta shift",
+    "deviation": "Deviation",
+    "lastRecalc": "Last recalculation",
+    "hoursAgo": "{h}h ago",
+    "anomaliesTitle": "Anomaly detection",
+    "impactsTitle": "Downstream impacts",
+    "spatialTitle": "Sanaga spatial outlook",
+    "spatialBody": "Cloud cover over the Adamawa plateau is expected to increase precipitation by 14% over 72h, reinforcing the P50 trend.",
+    "spatialTagLocation": "Location: Cameroon",
+    "spatialTagSync": "Real-time sync"
+  },
+  "prescriptions": {
+    "title": "Prescription Console",
+    "subtitle": "MPC optimization recommendations and propagational routing.",
+    "routingTitle": "Propagational Routing Diagram",
+    "routingSubtitle": "Estimating flow arrival at Édéa from upstream releases.",
+    "systemStatus": "System status",
+    "recommendedAction": "Recommended action",
+    "targetFlow": "Target flow",
+    "adjustment": "Adjustment",
+    "validate": "Validate prescription",
+    "apply": "Apply increment",
+    "applied": "Applied",
+    "stationId": "Station",
+    "gridFrequency": "Grid frequency stability",
+    "reservoirCapacityLabel": "Reservoir capacity",
+    "networkDemand": "Network demand",
+    "demandLow": "Low",
+    "demandModerate": "Moderate",
+    "demandHigh": "High",
+    "overall": "overall",
+    "leadEffect": "Effect at Édéa in {d} d"
+  },
+  "simulator": {
+    "title": "Simulator",
+    "subtitle": "Assess the impact of releases on storage and low-flow support.",
+    "controls": "Outflow controls",
+    "projectionTitle": "Hydrological projection: Édéa",
+    "viewFlow": "Flow",
+    "viewEnergy": "Energy",
+    "run": "Run scenario",
+    "reset": "Reset",
+    "running": "Running simulation…",
+    "outflowSubtitle": "Adjust reservoir discharge rates (m³/s)",
+    "compliance": "Compliance & warnings",
+    "ecoMinTitle": "Ecological minimum flow",
+    "ecoMinDesc": "Keeps Lom Pangar discharge above 40 m³/s.",
+    "floodTitle": "Downstream flood warning",
+    "floodDesc": "Threshold alert for Édéa residents (900 m³/s).",
+    "peakDischarge": "Peak discharge",
+    "powerCapacity": "Power capacity",
+    "riskProfile": "Risk profile",
+    "vsOracle": "vs Oracle",
+    "oracleLabel": "Oracle recommendation",
+    "simulatedLabel": "Simulated outcome",
+    "optimumEfficiency": "Optimum efficiency",
+    "warnEcoMin": "Ecological flow ({min} m³/s) not met: {dams}.",
+    "warnFlood": "Édéa flood threshold exceeded ({peak} > {threshold} m³/s).",
+    "warnOk": "Scenario compliant with operating constraints."
+  },
+  "opStatus": {
+    "optimal": "Optimal",
+    "stabilized": "Stabilized",
+    "optimizing": "Optimizing",
+    "drawdown": "Drawn down",
+    "refilling": "Refilling",
+    "spilling": "Spilling",
+    "critical": "Critical"
+  },
+  "impactStatus": {
+    "nominal": "Nominal",
+    "optimizing": "Optimizing",
+    "watch": "Watch list",
+    "critical": "Critical"
+  },
+  "prescriptionAction": {
+    "maintenir": "MAINTAIN",
+    "ouvrir": "OPEN",
+    "reduire": "REDUCE"
+  },
+  "prescriptionStatus": {
+    "maintenir": "Compliant",
+    "ouvrir": "Increased release",
+    "reduire": "Conservation"
+  }
+}

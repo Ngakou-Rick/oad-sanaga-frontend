@@ -1,0 +1,342 @@
+{
+  "common": {
+    "tagline": "Gestion coordonnée des réservoirs du bassin de la Sanaga.",
+    "menu": "Menu",
+    "account": "Compte",
+    "loading": "Chargement…",
+    "theme": {
+      "toggle": "Basculer le thème",
+      "light": "Clair",
+      "dark": "Sombre",
+      "system": "Système"
+    },
+    "search": "Rechercher…",
+    "liveSync": "Live Sync",
+    "notifications": "Notifications",
+    "help": "Aide"
+  },
+  "nav": {
+    "supervision": "Supervision",
+    "oracle": "L'Oracle",
+    "prescriptions": "Prescriptions",
+    "simulator": "Simulateur",
+    "settings": "Paramètres",
+    "support": "Support",
+    "logout": "Se déconnecter"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page demandée n'existe pas ou a été déplacée.",
+    "cta": "Retour au tableau de bord"
+  },
+  "login": {
+    "badge": "Accès sécurisé",
+    "title": "Connexion à l'OAD Sanaga",
+    "subtitle": "Plateforme de pilotage des barrages-réservoirs — Electricity Development Corporation.",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "forgot": "Mot de passe oublié ?",
+    "remember": "Rester connecté",
+    "submit": "Se connecter",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "restricted": "Accès réservé aux opérateurs et ingénieurs autorisés d'EDC.",
+    "eyebrow": "Outil d'aide à la décision",
+    "foot": "Electricity Development Corporation — Bassin de la Sanaga, Cameroun",
+    "validation": {
+      "emailRequired": "L'adresse e-mail est requise",
+      "emailInvalid": "Adresse e-mail invalide",
+      "passwordMin": "Le mot de passe doit contenir au moins 8 caractères",
+      "invalidCredentials": "Identifiants invalides"
+    },
+    "showcase": {
+      "etiage": {
+        "title": "Sécurisation de l'étiage",
+        "description": "Anticiper les basses eaux et garantir le débit réservé en aval jusqu'à Edéa, même en saison sèche."
+      },
+      "lompangar": {
+        "title": "Optimisation de Lom Pangar",
+        "description": "Piloter les 6,2 milliards de m³ du réservoir pour soutenir la production hydroélectrique toute l'année."
+      },
+      "forecast": {
+        "title": "Prévision des débits",
+        "description": "Débits entrants (QE) projetés par modèles hybrides — SARIMA, Prophet, CNN-BiLSTM — avec bandes P10–P90."
+      },
+      "coordination": {
+        "title": "Coordination des réservoirs",
+        "description": "Mbakaou, Mapé, Lom Pangar et Bamendjin pilotés depuis une vue unifiée du bassin de la Sanaga."
+      },
+      "whatif": {
+        "title": "Simulateur What-If",
+        "description": "Tester des scénarios de lâchers et mesurer l'impact instantané sur les volumes et le soutien d'étiage."
+      }
+    }
+  },
+  "forgotPassword": {
+    "title": "Réinitialiser le mot de passe",
+    "description": "Saisissez votre adresse e-mail professionnelle. Un lien de réinitialisation vous sera envoyé.",
+    "email": "Adresse e-mail",
+    "submit": "Envoyer le lien",
+    "back": "Retour à la connexion",
+    "note": "Si vous ne recevez rien, contactez l'administrateur système d'EDC."
+  },
+  "dashboard": {
+    "title": "Vue d'ensemble du bassin",
+    "subtitle": "État hydrologique consolidé des quatre barrages-réservoirs de la Sanaga.",
+    "totalStorage": "Stock total",
+    "ofCapacity": "sur {value}",
+    "fillRate": "Taux de remplissage",
+    "acrossReservoirs": "sur {count} réservoirs",
+    "totalInflow": "Apports entrants",
+    "aggregateQe": "Somme des QE",
+    "totalRelease": "Lâchers totaux",
+    "reservoirsTitle": "Réservoirs",
+    "basinMapTitle": "Carte du bassin",
+    "basinMapCaption": "Bassin versant de la Sanaga et localisation des ouvrages.",
+    "etiage": {
+      "normal": {
+        "label": "Étiage maîtrisé",
+        "title": "Soutien d'étiage assuré",
+        "description": "Les volumes stockés permettent de garantir le débit réservé en aval jusqu'à Edéa."
+      },
+      "watch": {
+        "label": "Vigilance",
+        "title": "Vigilance étiage",
+        "description": "Un ou plusieurs réservoirs approchent du seuil bas. Surveiller les lâchers et les apports."
+      },
+      "alert": {
+        "label": "Alerte",
+        "title": "Alerte étiage",
+        "description": "Niveau critique atteint. Le soutien du débit réservé en aval est compromis à court terme."
+      }
+    }
+  },
+  "barrages": {
+    "title": "Barrages-réservoirs",
+    "subtitle": "Les quatre ouvrages piloteurs du bassin de la Sanaga.",
+    "table": {
+      "name": "Ouvrage",
+      "river": "Cours d'eau",
+      "capacity": "Capacité",
+      "watershed": "Bassin versant",
+      "fill": "Remplissage",
+      "status": "État",
+      "action": "Action",
+      "view": "Détails"
+    },
+    "status": {
+      "normal": "Normal",
+      "watch": "Vigilance",
+      "alert": "Alerte"
+    },
+    "detail": {
+      "river": "Cours d'eau",
+      "capacity": "Capacité utile",
+      "watershed": "Bassin versant",
+      "commissioned": "Mise en service",
+      "back": "Tous les barrages",
+      "tabs": {
+        "overview": "Niveaux",
+        "forecast": "Prévisions",
+        "history": "Historique"
+      }
+    },
+    "kpi": {
+      "currentVolume": "Volume actuel",
+      "capacityShort": "de la capacité",
+      "fillRate": "Remplissage",
+      "inflow": "Débit entrant (QE)",
+      "avg12m": "Moy. 12 mois :",
+      "release": "Débit lâché (QL)",
+      "downstream": "Vers l'aval"
+    },
+    "charts": {
+      "levelTitle": "Évolution du volume",
+      "levelSubtitle": "Volume stocké mensuel (hm³) et capacité utile.",
+      "volume": "Volume",
+      "capacity": "Capacité",
+      "flowTitle": "Débits entrants / lâchés",
+      "flowSubtitle": "QE et QL mensuels (m³/s).",
+      "inflow": "Entrant (QE)",
+      "release": "Lâché (QL)"
+    }
+  },
+  "forecast": {
+    "title": "Prévision des débits entrants",
+    "subtitle": "Projection du QE sur 12 mois avec bande d'incertitude P10–P90.",
+    "model": "Modèle de prévision",
+    "models": {
+      "sarimax": "SARIMAX (saisonnier)",
+      "prophet": "Prophet",
+      "cnnbilstm": "CNN-BiLSTM + attention"
+    },
+    "chartTitle": "QE observé et prévu",
+    "chartSubtitle": "Tronc observé puis projection mensuelle avec bande P10–P90.",
+    "observed": "Observé",
+    "median": "Médiane (P50)",
+    "band": "Bande P10–P90",
+    "boundary": "Prévision"
+  },
+  "whatif": {
+    "title": "Simulateur What-If",
+    "subtitle": "Évaluer l'impact d'une stratégie de lâchers sur les volumes et le soutien d'étiage.",
+    "paramsTitle": "Paramètres du scénario",
+    "paramsSubtitle": "Ajustez les leviers de gestion puis lancez la simulation.",
+    "reservoir": "Réservoir",
+    "targetRelease": "Débit lâché cible",
+    "horizon": "Horizon",
+    "months": "mois",
+    "inflowReduction": "Réduction des apports",
+    "run": "Lancer la simulation",
+    "running": "Simulation en cours…",
+    "resultTitle": "Résultat",
+    "resultSubtitle": "Projection du volume et indicateurs de risque.",
+    "empty": "Lancez une simulation pour afficher les résultats.",
+    "projectedVolume": "Volume projeté",
+    "ofCapacity": "de la capacité",
+    "etiageSupport": "Soutien d'étiage",
+    "days": "jours",
+    "atTargetRelease": "au débit cible",
+    "risk": "Niveau de risque",
+    "risks": {
+      "low": "Faible",
+      "medium": "Modéré",
+      "high": "Élevé"
+    }
+  },
+  "parametres": {
+    "title": "Paramètres",
+    "subtitle": "Préférences d'affichage et informations sur l'application.",
+    "appearance": "Apparence",
+    "appearanceDesc": "Thème clair, sombre ou synchronisé avec le système.",
+    "theme": "Thème",
+    "language": "Langue",
+    "languageDesc": "Langue de l'interface.",
+    "about": "À propos",
+    "aboutDesc": "Couche de prescription de l'OAD pour la gestion des barrages-réservoirs de la Sanaga.",
+    "version": "Version"
+  },
+  "emergency": {
+    "button": "Arrêt d'urgence",
+    "title": "Confirmer l'arrêt d'urgence",
+    "description": "Tous les lâchers seront ramenés au débit écologique minimal (40 m³/s), une alerte sera diffusée et l'action journalisée. Confirmer ?",
+    "confirm": "Armer l'arrêt",
+    "cancel": "Annuler",
+    "armedTitle": "Arrêt d'urgence armé",
+    "armedDescription": "Lâchers ramenés au débit écologique. Optimisation suspendue.",
+    "lift": "Lever"
+  },
+  "supervision": {
+    "title": "Supervision",
+    "subtitle": "Topologie du bassin et état des réservoirs en temps réel.",
+    "topologyTitle": "Topologie du bassin",
+    "topologySubtitle": "Visualisation des vecteurs de flux en temps réel.",
+    "reservoirStatus": "État des réservoirs",
+    "kpiFlow": "Débit temps réel (Édéa)",
+    "kpiGeneration": "Génération estimée",
+    "kpiSaturation": "Saturation du bassin",
+    "kpiHealth": "Santé système"
+  },
+  "oracle": {
+    "title": "L'Oracle",
+    "subtitle": "Prévision hydrologique SARIMAX — anticipation volumétrique à 6 mois.",
+    "projectionTitle": "Projection des débits (m³/s)",
+    "regimeAverage": "Moyen",
+    "regimeDry": "Sec",
+    "regimeWet": "Humide",
+    "reservoir": "Réservoir",
+    "regime": "Régime",
+    "historicalOverlay": "Historique",
+    "export": "Exporter le rapport",
+    "expectedPeak": "Pic attendu",
+    "vsHistoric": "vs moyenne historique",
+    "cumulativeVolume": "Volume cumulé",
+    "ofCapacityProjected": "de la capacité (projeté)",
+    "confidence": "Fiabilité du modèle",
+    "reliability": "fiabilité",
+    "deltaShift": "Variation sur 30 jours",
+    "deviation": "Déviation",
+    "lastRecalc": "Dernier recalcul",
+    "hoursAgo": "il y a {h} h",
+    "anomaliesTitle": "Détection d'anomalies",
+    "impactsTitle": "Impacts aval",
+    "spatialTitle": "Aperçu spatial Sanaga",
+    "spatialBody": "La couverture nuageuse sur le plateau de l'Adamaoua devrait accroître les précipitations de 14 % sur 72 h, renforçant la tendance P50.",
+    "spatialTagLocation": "Localisation : Cameroun",
+    "spatialTagSync": "Synchronisation temps réel"
+  },
+  "prescriptions": {
+    "title": "Console de prescription",
+    "subtitle": "Recommandations d'optimisation MPC et routage propagationnel.",
+    "routingTitle": "Diagramme de routage propagationnel",
+    "routingSubtitle": "Estimation de l'arrivée des débits à Édéa depuis les lâchers amont.",
+    "systemStatus": "État du système",
+    "recommendedAction": "Action recommandée",
+    "targetFlow": "Débit cible",
+    "adjustment": "Ajustement",
+    "validate": "Valider la prescription",
+    "apply": "Appliquer l'incrément",
+    "applied": "Appliquée",
+    "stationId": "Station",
+    "gridFrequency": "Stabilité fréquence réseau",
+    "reservoirCapacityLabel": "Capacité réservoirs",
+    "networkDemand": "Demande réseau",
+    "demandLow": "Faible",
+    "demandModerate": "Modérée",
+    "demandHigh": "Élevée",
+    "overall": "global",
+    "leadEffect": "Effet à Édéa sous {d} j"
+  },
+  "simulator": {
+    "title": "Simulateur",
+    "subtitle": "Évaluer l'impact des lâchers sur les volumes et le soutien d'étiage.",
+    "controls": "Contrôles de lâchers",
+    "projectionTitle": "Projection hydrologique : Édéa",
+    "viewFlow": "Débit",
+    "viewEnergy": "Énergie",
+    "run": "Lancer le scénario",
+    "reset": "Réinitialiser",
+    "running": "Simulation en cours…",
+    "outflowSubtitle": "Ajuster les débits de lâcher (m³/s)",
+    "compliance": "Conformité & avertissements",
+    "ecoMinTitle": "Débit écologique minimal",
+    "ecoMinDesc": "Maintient le lâcher de Lom Pangar au-dessus de 40 m³/s.",
+    "floodTitle": "Alerte crue aval",
+    "floodDesc": "Seuil d'alerte pour les riverains d'Édéa (900 m³/s).",
+    "peakDischarge": "Pic de débit",
+    "powerCapacity": "Capacité de production",
+    "riskProfile": "Profil de risque",
+    "vsOracle": "vs Oracle",
+    "oracleLabel": "Recommandation Oracle",
+    "simulatedLabel": "Résultat simulé",
+    "optimumEfficiency": "Efficience optimale",
+    "warnEcoMin": "Débit écologique ({min} m³/s) non respecté : {dams}.",
+    "warnFlood": "Seuil de crue à Édéa dépassé ({peak} > {threshold} m³/s).",
+    "warnOk": "Scénario conforme aux contraintes d'exploitation."
+  },
+  "opStatus": {
+    "optimal": "Optimal",
+    "stabilized": "Stabilisé",
+    "optimizing": "Optimisation",
+    "drawdown": "Marnage",
+    "refilling": "Remplissage",
+    "spilling": "Déversement",
+    "critical": "Critique"
+  },
+  "impactStatus": {
+    "nominal": "Nominal",
+    "optimizing": "Optimisation",
+    "watch": "Surveillance",
+    "critical": "Critique"
+  },
+  "prescriptionAction": {
+    "maintenir": "MAINTENIR",
+    "ouvrir": "OUVRIR",
+    "reduire": "RÉDUIRE"
+  },
+  "prescriptionStatus": {
+    "maintenir": "Conforme",
+    "ouvrir": "Lâcher accru",
+    "reduire": "Conservation"
+  }
+}
