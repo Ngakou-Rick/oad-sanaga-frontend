@@ -49,7 +49,7 @@ export function AppSidebar() {
   const openEmergency = useUiStore((s) => s.openEmergency);
 
   return (
-    <aside className="bg-sidebar text-sidebar-foreground hidden w-64 shrink-0 flex-col border-r lg:flex">
+    <aside className="bg-sidebar text-sidebar-foreground sticky top-0 hidden h-screen w-64 shrink-0 flex-col border-r lg:flex">
       <div className="flex h-16 items-center gap-2.5 border-b px-5">
         <EdcMark className="size-8" />
         <div className="leading-tight">

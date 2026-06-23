@@ -1,30 +1,22 @@
-import { Droplets, Gauge, HeartPulse, Zap } from "lucide-react";
+import { Droplets, Gauge } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-import type { EtiageStatus } from "@/types/barrage";
-import { etiageToken } from "@/lib/status";
-import { StatusPill } from "@/components/status-pill";
 import { Card, CardContent } from "@/components/ui/card";
-import { cn, formatFlow, formatNumber } from "@/lib/utils";
+import { cn, formatFlow } from "@/lib/utils";
 
 interface KpiProps {
   edeaFlow: number;
-  generationMW: number;
-  saturationPct: number;
-  status: EtiageStatus;
+  bviFlow: number;
 }
 
 export function SupervisionKpis({
   edeaFlow,
-  generationMW,
-  saturationPct,
-  status,
+  bviFlow,
 }: KpiProps) {
   const t = useTranslations("supervision");
-  const td = useTranslations("dashboard");
 
   return (
-    <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
       <Stat
         icon={Droplets}
         accent="text-chart-1"
@@ -32,28 +24,11 @@ export function SupervisionKpis({
         value={formatFlow(edeaFlow)}
       />
       <Stat
-        icon={Zap}
-        accent="text-chart-4"
-        label={t("kpiGeneration")}
-        value={`${formatNumber(generationMW)} MW`}
-      />
-      <Stat
         icon={Gauge}
         accent="text-chart-2"
-        label={t("kpiSaturation")}
-        value={`${saturationPct}%`}
+        label={t("kpiBvi")}
+        value={formatFlow(bviFlow)}
       />
-      <Card>
-        <CardContent className="space-y-2">
-          <div className="text-muted-foreground flex items-center gap-2 text-sm">
-            <HeartPulse className="size-4 text-status-ok" />
-            {t("kpiHealth")}
-          </div>
-          <StatusPill token={etiageToken(status)}>
-            {td(`etiage.${status}.label`)}
-          </StatusPill>
-        </CardContent>
-      </Card>
     </div>
   );
 }

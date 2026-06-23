@@ -231,21 +231,26 @@
     "subtitle": "Topologie du bassin et état des réservoirs en temps réel.",
     "topologyTitle": "Topologie du bassin",
     "topologySubtitle": "Visualisation des vecteurs de flux en temps réel.",
-    "reservoirStatus": "État des réservoirs",
+    "reservoirStatus": "Débits prédits du jour",
     "kpiFlow": "Débit temps réel (Édéa)",
-    "kpiGeneration": "Génération estimée",
-    "kpiSaturation": "Saturation du bassin",
-    "kpiHealth": "Santé système"
+    "kpiBvi": "BVI",
+    "kpiHealth": "Santé système",
+    "predictedFlow": "Débit prédit"
   },
   "oracle": {
     "title": "L'Oracle",
     "subtitle": "Prévision hydrologique SARIMAX — anticipation volumétrique à 6 mois.",
     "projectionTitle": "Projection des débits (m³/s)",
-    "regimeAverage": "Moyen",
-    "regimeDry": "Sec",
-    "regimeWet": "Humide",
+    "predictions": "Prédictions",
+    "optimization": "Optimisation",
+    "horizons": {
+      "weekly": "Hebdomadaire",
+      "monthly": "Mensuelle",
+      "semi-monthly": "Semi-mensuelle",
+      "seasonal": "Saisonnier",
+      "semi-seasonal": "Semi-saisonnier"
+    },
     "reservoir": "Réservoir",
-    "regime": "Régime",
     "historicalOverlay": "Historique",
     "export": "Exporter le rapport",
     "expectedPeak": "Pic attendu",
@@ -293,7 +298,6 @@
     "controls": "Contrôles de lâchers",
     "projectionTitle": "Projection hydrologique : Édéa",
     "viewFlow": "Débit",
-    "viewEnergy": "Énergie",
     "run": "Lancer le scénario",
     "reset": "Réinitialiser",
     "running": "Simulation en cours…",
@@ -304,7 +308,6 @@
     "floodTitle": "Alerte crue aval",
     "floodDesc": "Seuil d'alerte pour les riverains d'Édéa (900 m³/s).",
     "peakDischarge": "Pic de débit",
-    "powerCapacity": "Capacité de production",
     "riskProfile": "Profil de risque",
     "vsOracle": "vs Oracle",
     "oracleLabel": "Recommandation Oracle",
@@ -332,7 +335,9 @@
   "prescriptionAction": {
     "maintenir": "MAINTENIR",
     "ouvrir": "OUVRIR",
-    "reduire": "RÉDUIRE"
+    "reduire": "RÉDUIRE",
+    "groupLac1": "Stratégie Lac 1 (Lom Pangar et Mbakaou)",
+    "groupLac2": "Stratégie Lac 2 (Mapé et Bamendjin)"
   },
   "prescriptionStatus": {
     "maintenir": "Conforme",

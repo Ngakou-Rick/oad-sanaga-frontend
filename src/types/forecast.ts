@@ -3,6 +3,13 @@ import type { BarrageId } from "./barrage";
 // Modeles de prevision disponibles dans la Couche d'Inference.
 export type ForecastModel = "sarimax" | "prophet" | "cnn-bilstm";
 
+export type ForecastHorizon =
+  | "weekly"
+  | "monthly"
+  | "semi-monthly"
+  | "seasonal"
+  | "semi-seasonal";
+
 // Variable cible d'une prevision.
 export type ForecastTarget = "qe" | "vol";
 

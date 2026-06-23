@@ -1,5 +1,6 @@
 import { getBarrage } from "@/config/barrages";
 import type {
+  ForecastHorizon,
   ForecastModel,
   ForecastPoint,
   ForecastSeries,
@@ -33,7 +34,9 @@ export async function fetchForecast(
   barrageId: string,
   model: ForecastModel,
   regime: OracleRegime = "average",
+  _horizon: ForecastHorizon = "monthly", // unused in mock
 ): Promise<ForecastSeries> {
+  void _horizon;
   const meta = getBarrage(barrageId);
   if (!meta) throw new Error(`Barrage inconnu: ${barrageId}`);
 

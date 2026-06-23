@@ -10,6 +10,8 @@ import {
 import { AnomalyList } from "@/components/features/oracle/oracle-anomalies";
 import { DownstreamImpacts } from "@/components/features/oracle/oracle-impacts";
 import { SpatialOutlook } from "@/components/features/oracle/oracle-spatial";
+import { SimulatorPanel } from "@/components/features/simulator/simulator-panel";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -28,22 +30,35 @@ export default async function OraclePage({ params }: Props) {
         <p className="text-muted-foreground text-sm">{t("subtitle")}</p>
       </header>
 
-      <OracleToolbar />
+      <Tabs defaultValue="predictions" className="space-y-6">
+        <TabsList>
+          <TabsTrigger value="predictions">{t("predictions")}</TabsTrigger>
+          <TabsTrigger value="optimization">{t("optimization")}</TabsTrigger>
+        </TabsList>
 
-      <div className="grid gap-6 lg:grid-cols-3">
-        <div className="lg:col-span-2">
-          <OracleForecastChart />
-        </div>
-        <OracleMetrics />
-      </div>
+        <TabsContent value="predictions" className="space-y-6">
+          <OracleToolbar />
 
-      <div className="grid gap-6 md:grid-cols-3">
-        <OracleDeltaCard />
-        <AnomalyList anomalies={anomalies} />
-        <DownstreamImpacts impacts={impacts} />
-      </div>
+          <div className="grid gap-6 lg:grid-cols-3">
+            <div className="lg:col-span-2">
+              <OracleForecastChart />
+            </div>
+            <OracleMetrics />
+          </div>
 
-      <SpatialOutlook />
+          <div className="grid gap-6 md:grid-cols-3">
+            <OracleDeltaCard />
+            <AnomalyList anomalies={anomalies} />
+            <DownstreamImpacts impacts={impacts} />
+          </div>
+
+          <SpatialOutlook />
+        </TabsContent>
+
+        <TabsContent value="optimization" className="space-y-6">
+          <SimulatorPanel />
+        </TabsContent>
+      </Tabs>
     </div>
   );
 }

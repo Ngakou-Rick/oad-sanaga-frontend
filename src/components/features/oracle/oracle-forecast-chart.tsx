@@ -34,12 +34,17 @@ export function OracleForecastChart() {
   const locale = useLocale();
   const theme = useChartTheme();
 
-  const reservoirId = useBasinStore((s) => s.selectedReservoirId) ?? "lom-pangar";
-  const model = useOracleStore((s) => s.model);
-  const regime = useOracleStore((s) => s.regime);
-  const historicalOverlay = useOracleStore((s) => s.historicalOverlay);
+  const reservoirId =
+    useBasinStore((s) => s.selectedReservoirId) ?? "lom-pangar";
+  const { historicalOverlay, horizon } = useOracleStore();
 
-  const { data, isLoading } = useForecast(reservoirId, model, regime);
+  // Note: model and regime are now fixed to sarimax and average.
+  const { data, isLoading } = useForecast(
+    reservoirId,
+    "sarimax",
+    "average",
+    horizon,
+  );
   const meta = getBarrage(reservoirId);
 
   const fmtMonth = React.useCallback(

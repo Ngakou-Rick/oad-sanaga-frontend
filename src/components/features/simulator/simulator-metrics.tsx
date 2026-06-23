@@ -1,13 +1,13 @@
 "use client";
 
-import { AlertTriangle, TrendingUp, Zap } from "lucide-react";
+import { AlertTriangle, TrendingUp } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import type { RiskLevel } from "@/types/simulation";
 import { useSimulatorStore } from "@/stores/simulator-store";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { cn, formatFlow, formatNumber } from "@/lib/utils";
+import { cn, formatFlow } from "@/lib/utils";
 
 const RISK_CLS: Record<RiskLevel, string> = {
   low: "bg-status-ok/15 text-status-ok",
@@ -23,8 +23,8 @@ export function SimulatorMetrics() {
 
   if (isRunning || !result) {
     return (
-      <div className="grid gap-4 sm:grid-cols-3">
-        {[0, 1, 2].map((i) => (
+      <div className="grid gap-4 sm:grid-cols-2">
+        {[0, 1].map((i) => (
           <Skeleton key={i} className="h-28 w-full" />
         ))}
       </div>
@@ -35,7 +35,7 @@ export function SimulatorMetrics() {
   const high = result.risk === "high";
 
   return (
-    <div className="grid gap-4 sm:grid-cols-3">
+    <div className="grid gap-4 sm:grid-cols-2">
       <Card>
         <CardContent className="space-y-1.5">
           <div className="text-muted-foreground text-xs font-medium tracking-wide uppercase">
@@ -53,21 +53,6 @@ export function SimulatorMetrics() {
             <TrendingUp className="size-3" />
             {up ? "+" : ""}
             {result.peakDeltaVsOraclePct}% {t("vsOracle")}
-          </span>
-        </CardContent>
-      </Card>
-
-      <Card>
-        <CardContent className="space-y-1.5">
-          <div className="text-muted-foreground text-xs font-medium tracking-wide uppercase">
-            {t("powerCapacity")}
-          </div>
-          <div className="text-2xl font-semibold tabular-nums">
-            {formatNumber(result.powerCapacityMW)} MW
-          </div>
-          <span className="text-primary inline-flex items-center gap-1 text-xs font-medium">
-            <Zap className="size-3" />
-            {t("optimumEfficiency")}
           </span>
         </CardContent>
       </Card>
