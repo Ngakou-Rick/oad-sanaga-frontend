@@ -16,8 +16,6 @@ import {
 } from "@/components/features/supervision/reservoir-status-rail";
 import { SupervisionKpis } from "@/components/features/supervision/supervision-kpis";
 
-const MW_PER_M3S = 0.46;
-
 type Props = { params: Promise<{ locale: string }> };
 
 export default async function SupervisionPage({ params }: Props) {
@@ -35,9 +33,7 @@ export default async function SupervisionPage({ params }: Props) {
       id: b.id,
       name: b.name,
       river: b.river,
-      vol: s.vol,
-      capacityHm3: b.capacityHm3,
-      fillRatio: s.fillRatio,
+      qe: s.qe,
       op: reservoirOpStatus(s.fillRatio, trendPct),
     };
   });
@@ -59,9 +55,7 @@ export default async function SupervisionPage({ params }: Props) {
 
       <SupervisionKpis
         edeaFlow={basin.totalRelease}
-        generationMW={Math.round(basin.totalRelease * MW_PER_M3S)}
-        saturationPct={Math.round(basin.fillRatio * 100)}
-        status={basin.status}
+        bviFlow={basin.totalInflow}
       />
 
       <div className="grid gap-6 lg:grid-cols-3">

@@ -2,7 +2,6 @@ import {
   Activity,
   BrainCircuit,
   ClipboardList,
-  SlidersHorizontal,
   type LucideIcon,
 } from "lucide-react";
 
@@ -17,5 +16,4 @@ export const MAIN_NAV: NavItem[] = [
   { href: "/supervision", labelKey: "supervision", icon: Activity },
   { href: "/oracle", labelKey: "oracle", icon: BrainCircuit },
   { href: "/prescriptions", labelKey: "prescriptions", icon: ClipboardList },
-  { href: "/simulateur", labelKey: "simulator", icon: SlidersHorizontal },
 ];

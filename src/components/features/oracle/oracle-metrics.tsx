@@ -29,10 +29,15 @@ interface Stats {
 }
 
 function useOracleStats(): { isLoading: boolean; stats: Stats | null } {
-  const reservoirId = useBasinStore((s) => s.selectedReservoirId) ?? "lom-pangar";
-  const model = useOracleStore((s) => s.model);
-  const regime = useOracleStore((s) => s.regime);
-  const { data, isLoading } = useForecast(reservoirId, model, regime);
+  const reservoirId =
+    useBasinStore((s) => s.selectedReservoirId) ?? "lom-pangar";
+  const horizon = useOracleStore((s) => s.horizon);
+  const { data, isLoading } = useForecast(
+    reservoirId,
+    "sarimax",
+    "average",
+    horizon,
+  );
   const meta = getBarrage(reservoirId);
 
   if (!data || !meta) return { isLoading, stats: null };
@@ -56,7 +61,7 @@ function useOracleStats(): { isLoading: boolean; stats: Stats | null } {
       capacityPct: Math.round((cumHm3 / meta.capacityHm3) * 100),
       deltaPct:
         Math.round(((firstFc - lastObs) / Math.max(lastObs, 1)) * 1000) / 10,
-      confidence: CONFIDENCE[model],
+      confidence: CONFIDENCE["sarimax"],
     },
   };
 }

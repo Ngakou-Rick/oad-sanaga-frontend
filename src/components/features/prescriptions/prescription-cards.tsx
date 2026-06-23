@@ -96,6 +96,7 @@ function PrescriptionCard({ p }: { p: Prescription }) {
 }
 
 export function PrescriptionCards() {
+  const t = useTranslations("prescriptionAction");
   const items = usePrescriptionStore((s) => s.items);
   const isLoading = usePrescriptionStore((s) => s.isLoading);
   const load = usePrescriptionStore((s) => s.load);
@@ -106,19 +107,57 @@ export function PrescriptionCards() {
 
   if (isLoading && items.length === 0) {
     return (
-      <div className="grid gap-4 sm:grid-cols-2">
-        {[0, 1, 2, 3].map((i) => (
-          <Skeleton key={i} className="h-56 w-full" />
-        ))}
+      <div className="grid gap-6">
+        <div className="space-y-4">
+          <Skeleton className="h-6 w-48" />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {[0, 1].map((i) => (
+              <Skeleton key={i} className="h-56 w-full" />
+            ))}
+          </div>
+        </div>
+        <div className="space-y-4">
+          <Skeleton className="h-6 w-48" />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {[0, 1].map((i) => (
+              <Skeleton key={i} className="h-56 w-full" />
+            ))}
+          </div>
+        </div>
       </div>
     );
   }
 
+  const lac1 = items.filter(
+    (p) => p.barrageId === "lom-pangar" || p.barrageId === "mbakaou",
+  );
+  const lac2 = items.filter(
+    (p) => p.barrageId === "mape" || p.barrageId === "bamendjin",
+  );
+
   return (
-    <div className="grid gap-4 sm:grid-cols-2">
-      {items.map((p) => (
-        <PrescriptionCard key={p.barrageId} p={p} />
-      ))}
+    <div className="space-y-8">
+      <section className="space-y-4">
+        <h3 className="text-sm font-bold tracking-tight text-muted-foreground uppercase">
+          {t("groupLac1")}
+        </h3>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {lac1.map((p) => (
+            <PrescriptionCard key={p.barrageId} p={p} />
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h3 className="text-sm font-bold tracking-tight text-muted-foreground uppercase">
+          {t("groupLac2")}
+        </h3>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {lac2.map((p) => (
+            <PrescriptionCard key={p.barrageId} p={p} />
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

@@ -4,12 +4,10 @@ import { Download, History } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { BARRAGES } from "@/config/barrages";
-import type { BarrageId, } from "@/types/barrage";
-import type { ForecastModel } from "@/types/forecast";
-import type { OracleRegime } from "@/types/prescription";
+import type { BarrageId } from "@/types/barrage";
+import type { ForecastHorizon } from "@/types/forecast";
 import { useBasinStore } from "@/stores/basin-store";
 import { useOracleStore } from "@/stores/oracle-store";
-import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import {
   Select,
@@ -19,28 +17,22 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 
-const REGIMES: { value: OracleRegime; key: string }[] = [
-  { value: "average", key: "regimeAverage" },
-  { value: "dry", key: "regimeDry" },
-  { value: "wet", key: "regimeWet" },
+const HORIZONS: ForecastHorizon[] = [
+  "weekly",
+  "monthly",
+  "semi-monthly",
+  "seasonal",
+  "semi-seasonal",
 ];
-const MODELS: ForecastModel[] = ["sarimax", "prophet", "cnn-bilstm"];
-const MODEL_KEY: Record<ForecastModel, string> = {
-  sarimax: "sarimax",
-  prophet: "prophet",
-  "cnn-bilstm": "cnnbilstm",
-};
 
 export function OracleToolbar() {
   const t = useTranslations("oracle");
-  const tf = useTranslations("forecast");
 
-  const reservoirId = useBasinStore((s) => s.selectedReservoirId) ?? "lom-pangar";
+  const reservoirId =
+    useBasinStore((s) => s.selectedReservoirId) ?? "lom-pangar";
   const setReservoir = useBasinStore((s) => s.setSelectedReservoir);
-  const regime = useOracleStore((s) => s.regime);
-  const setRegime = useOracleStore((s) => s.setRegime);
-  const model = useOracleStore((s) => s.model);
-  const setModel = useOracleStore((s) => s.setModel);
+  const horizon = useOracleStore((s) => s.horizon);
+  const setHorizon = useOracleStore((s) => s.setHorizon);
   const historicalOverlay = useOracleStore((s) => s.historicalOverlay);
   const toggleOverlay = useOracleStore((s) => s.toggleHistoricalOverlay);
 
@@ -63,14 +55,17 @@ export function OracleToolbar() {
           </SelectContent>
         </Select>
 
-        <Select value={model} onValueChange={(v) => setModel(v as ForecastModel)}>
+        <Select
+          value={horizon}
+          onValueChange={(v) => setHorizon(v as ForecastHorizon)}
+        >
           <SelectTrigger className="w-[200px]">
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
-            {MODELS.map((m) => (
-              <SelectItem key={m} value={m}>
-                {tf(`models.${MODEL_KEY[m]}`)}
+            {HORIZONS.map((h) => (
+              <SelectItem key={h} value={h}>
+                {t(`horizons.${h}`)}
               </SelectItem>
             ))}
           </SelectContent>
@@ -78,26 +73,6 @@ export function OracleToolbar() {
       </div>
 
       <div className="flex flex-wrap items-center gap-2">
-        <div className="bg-muted text-muted-foreground inline-flex h-9 items-center rounded-lg p-[3px]">
-          {REGIMES.map((r) => {
-            const active = regime === r.value;
-            return (
-              <button
-                key={r.value}
-                type="button"
-                onClick={() => setRegime(r.value)}
-                className={cn(
-                  "inline-flex h-full items-center rounded-md px-3 text-sm font-medium transition-colors",
-                  active
-                    ? "bg-background text-foreground shadow-sm"
-                    : "hover:text-foreground",
-                )}
-              >
-                {t(r.key)}
-              </button>
-            );
-          })}
-        </div>
 
         <Button
           variant={historicalOverlay ? "default" : "outline"}

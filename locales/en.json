@@ -231,21 +231,26 @@
     "subtitle": "Real-time basin topology and reservoir status.",
     "topologyTitle": "Basin Topology",
     "topologySubtitle": "Real-time flow vector visualization.",
-    "reservoirStatus": "Reservoir Status",
+    "reservoirStatus": "Predicted daily flows",
     "kpiFlow": "Real-time flow (Édéa)",
-    "kpiGeneration": "Est. generation",
-    "kpiSaturation": "Basin saturation",
-    "kpiHealth": "System health"
+    "kpiBvi": "BVI",
+    "kpiHealth": "System health",
+    "predictedFlow": "Predicted flow"
   },
   "oracle": {
     "title": "The Oracle",
     "subtitle": "SARIMAX hydrological forecast — 6-month volumetric look-ahead.",
     "projectionTitle": "Flow projection (m³/s)",
-    "regimeAverage": "Average",
-    "regimeDry": "Dry",
-    "regimeWet": "Wet",
+    "predictions": "Predictions",
+    "optimization": "Optimization",
+    "horizons": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "semi-monthly": "Semi-monthly",
+      "seasonal": "Seasonal",
+      "semi-seasonal": "Semi-seasonal"
+    },
     "reservoir": "Reservoir",
-    "regime": "Regime",
     "historicalOverlay": "Historical overlay",
     "export": "Export report",
     "expectedPeak": "Expected peak",
@@ -293,7 +298,6 @@
     "controls": "Outflow controls",
     "projectionTitle": "Hydrological projection: Édéa",
     "viewFlow": "Flow",
-    "viewEnergy": "Energy",
     "run": "Run scenario",
     "reset": "Reset",
     "running": "Running simulation…",
@@ -304,7 +308,6 @@
     "floodTitle": "Downstream flood warning",
     "floodDesc": "Threshold alert for Édéa residents (900 m³/s).",
     "peakDischarge": "Peak discharge",
-    "powerCapacity": "Power capacity",
     "riskProfile": "Risk profile",
     "vsOracle": "vs Oracle",
     "oracleLabel": "Oracle recommendation",
@@ -332,7 +335,9 @@
   "prescriptionAction": {
     "maintenir": "MAINTAIN",
     "ouvrir": "OPEN",
-    "reduire": "REDUCE"
+    "reduire": "REDUCE",
+    "groupLac1": "Strategy Lac 1 (Lom Pangar and Mbakaou)",
+    "groupLac2": "Strategy Lac 2 (Mapé and Bamendjin)"
   },
   "prescriptionStatus": {
     "maintenir": "Compliant",

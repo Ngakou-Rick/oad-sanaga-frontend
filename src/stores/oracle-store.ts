@@ -1,22 +1,17 @@
 import { create } from "zustand";
-import type { ForecastModel } from "@/types/forecast";
-import type { OracleRegime } from "@/types/prescription";
+import type { ForecastHorizon } from "@/types/forecast";
 
 interface OracleState {
-  regime: OracleRegime;
-  model: ForecastModel;
+  horizon: ForecastHorizon;
   historicalOverlay: boolean;
-  setRegime: (regime: OracleRegime) => void;
-  setModel: (model: ForecastModel) => void;
+  setHorizon: (horizon: ForecastHorizon) => void;
   toggleHistoricalOverlay: () => void;
 }
 
 export const useOracleStore = create<OracleState>((set) => ({
-  regime: "average",
-  model: "sarimax",
+  horizon: "monthly",
   historicalOverlay: true,
-  setRegime: (regime) => set({ regime }),
-  setModel: (model) => set({ model }),
+  setHorizon: (horizon) => set({ horizon }),
   toggleHistoricalOverlay: () =>
     set((s) => ({ historicalOverlay: !s.historicalOverlay })),
 }));

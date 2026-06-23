@@ -14,22 +14,16 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { cn } from "@/lib/utils";
-
-const MW_PER_M3S = 0.46;
-
 export function SimulatorProjection() {
   const t = useTranslations("simulator");
   const theme = useChartTheme();
   const result = useSimulatorStore((s) => s.result);
   const isRunning = useSimulatorStore((s) => s.isRunning);
-  const view = useSimulatorStore((s) => s.view);
-  const setView = useSimulatorStore((s) => s.setView);
 
   const option = React.useMemo<EChartsOption | null>(() => {
     if (!result) return null;
-    const factor = view === "energy" ? MW_PER_M3S : 1;
-    const unit = view === "energy" ? "MW" : "m3/s";
+    const factor = 1;
+    const unit = "m3/s";
     const labels = result.projection.map((p) => `T+${p.t}h`);
 
     return {
@@ -80,30 +74,13 @@ export function SimulatorProjection() {
         },
       ] as EChartsOption["series"],
     };
-  }, [result, view, theme]);
+  }, [result, theme]);
 
   return (
     <Card>
       <CardHeader>
         <div className="flex items-center justify-between gap-4">
           <CardTitle>{t("projectionTitle")}</CardTitle>
-          <div className="bg-muted text-muted-foreground inline-flex h-9 items-center rounded-lg p-[3px]">
-            {(["flow", "energy"] as const).map((v) => (
-              <button
-                key={v}
-                type="button"
-                onClick={() => setView(v)}
-                className={cn(
-                  "inline-flex h-full items-center rounded-md px-3 text-sm font-medium transition-colors",
-                  view === v
-                    ? "bg-background text-foreground shadow-sm"
-                    : "hover:text-foreground",
-                )}
-              >
-                {v === "flow" ? t("viewFlow") : t("viewEnergy")}
-              </button>
-            ))}
-          </div>
         </div>
       </CardHeader>
       <CardContent className="space-y-3">
